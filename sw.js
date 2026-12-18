@@ -1,5 +1,5 @@
 // Statik die APP – Offline-Zwischenspeicher. Netz zuerst, damit neue Versionen sofort geladen werden.
-const CACHE = 'statik-app-v0.125.0';
+const CACHE = 'statik-app-v0.126.0';
 const DATEIEN = ['./', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png',
   'icon-maskable-192.png', 'icon-maskable-512.png', 'icon-180.png', 'favicon.ico'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(DATEIEN))); self.skipWaiting(); });
