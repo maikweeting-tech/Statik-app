@@ -2,4 +2,4 @@
 
 Handy-App (PWA) als GitHub-Pages-Seite: https://maikweeting-tech.github.io/statik-app/
 
-Aktuelle Version: 0.129.1
+Aktuelle Version: 0.129.2
